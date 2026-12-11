@@ -54,6 +54,7 @@ server/   # Express API + MongoDB integration
 - Node.js ^24.18.0
 - npm ^11.16.0
 - A local MongoDB instance or a free [MongoDB Atlas](https://www.mongodb.com/atlas?utm_campaign=devrel&utm_source=github&utm_medium=referral&utm_content=mean.stack.example&utm_term=learning.fuel) cluster
+    - Or [create an Atlas Ephemeral Cluster](https://www.mongodb.com/docs/atlas/tutorial/create-ephemeral-cluster/?utm_campaign=devrel&utm_source=github&utm_medium=referral&utm_content=mean.stack.example&utm_term=learning.fuel), a temporary Atlas Free cluster that you can claim within 7 days to convert into a standard Free cluster.
 
 ## Quick Start and MongoDB Setup
 
